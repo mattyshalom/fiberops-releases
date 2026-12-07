@@ -3,6 +3,26 @@
   "product": "fiberops",
   "releases": [
     {
+      "version": "1.0.1",
+      "publishedAt": "2026-12-07T14:58:00Z",
+      "severity": "NORMAL",
+      "notes": [
+        {
+          "type": "fix",
+          "text": "Updates check that the new version is working within a fixed time limit, and record why each check failed."
+        },
+        {
+          "type": "fix",
+          "text": "The SNMP trap listener no longer restarts over and over when network monitoring is switched off."
+        },
+        {
+          "type": "improvement",
+          "text": "Updates can be downloaded from a private image registry that uses its own port."
+        }
+      ],
+      "image": "ghcr.io/mattyshalom/fiberops@sha256:f6de039c5c0881980f8efb546028737d3905c145a5533c53208c1f2cfcaef008"
+    },
+    {
       "version": "1.0.0",
       "publishedAt": "2026-12-07T12:45:26Z",
       "severity": "NORMAL",
