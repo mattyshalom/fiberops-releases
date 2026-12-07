@@ -1,5 +1,62 @@
 {
   "schema": 1,
   "product": "fiberops",
-  "releases": []
+  "releases": [
+    {
+      "version": "1.0.0",
+      "publishedAt": "2026-12-07T12:45:26Z",
+      "severity": "NORMAL",
+      "notes": [
+        {
+          "type": "feature",
+          "text": "One-click updates: new versions appear here with what they bring, and an administrator installs them now or tonight. The server backs up first and puts the old version back by itself if the new one does not start."
+        },
+        {
+          "type": "feature",
+          "text": "Each department lands on its own dashboard and menu."
+        },
+        {
+          "type": "feature",
+          "text": "Engineers chosen by an administrator can add boxes and customers on the map and correct their positions from the field."
+        },
+        {
+          "type": "feature",
+          "text": "Accounts overview: the company's money at a glance, with the finance side for Accounts staff."
+        },
+        {
+          "type": "feature",
+          "text": "Nightly database backups with weekly restore tests and alerts."
+        },
+        {
+          "type": "feature",
+          "text": "Technician time sheets, offline job lists, a map of field jobs and Telegram notices about their jobs."
+        },
+        {
+          "type": "feature",
+          "text": "IP address management from MikroTik DHCP leases and pools, with IP conflict alarms."
+        },
+        {
+          "type": "feature",
+          "text": "Invoices and receipts e-mailed to customers with the PDF attached."
+        },
+        {
+          "type": "improvement",
+          "text": "ZTE ONU reading, and Huawei and ZTE provisioning previews."
+        },
+        {
+          "type": "fix",
+          "text": "Backups catch up after the server was switched off, and backup alerts say why a backup failed."
+        },
+        {
+          "type": "fix",
+          "text": "Maps no longer show \"Worker failed to load\"."
+        },
+        {
+          "type": "security",
+          "text": "Security hardening: updated components, stricter browser headers, and an image without source code."
+        }
+      ],
+      "image": "ghcr.io/mattyshalom/fiberops@sha256:a5868e7c6286479999acd592779253e9c1d7fefe6d378617471d380c409f8a1e"
+    }
+  ]
 }
