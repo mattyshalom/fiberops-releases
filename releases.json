@@ -3,6 +3,18 @@
   "product": "fiberops",
   "releases": [
     {
+      "version": "1.0.2",
+      "publishedAt": "2026-12-07T16:49:00Z",
+      "severity": "NORMAL",
+      "notes": [
+        {
+          "type": "improvement",
+          "text": "Maintenance: ThinkNet's release tooling brought up to date. Nothing changes in how FiberOps works."
+        }
+      ],
+      "image": "ghcr.io/mattyshalom/fiberops@sha256:699ad041705dc751869a7bcfa40d59307b278ad175bd8afdb60068c87e7db5db"
+    },
+    {
       "version": "1.0.1",
       "publishedAt": "2026-12-07T14:58:00Z",
       "severity": "NORMAL",
