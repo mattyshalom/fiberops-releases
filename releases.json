@@ -3,6 +3,26 @@
   "product": "fiberops",
   "releases": [
     {
+      "version": "1.0.3",
+      "publishedAt": "2026-12-07T20:04:31Z",
+      "severity": "NORMAL",
+      "notes": [
+        {
+          "type": "feature",
+          "text": "FiberOps can be installed on an ISP's own server with one command, without the source code; later versions install from this screen."
+        },
+        {
+          "type": "improvement",
+          "text": "On servers installed that way, each update also brings that version's settings files, and puts the old ones back if the update is rolled back."
+        },
+        {
+          "type": "fix",
+          "text": "Settings files are kept private to the server's FiberOps account during installation."
+        }
+      ],
+      "image": "ghcr.io/mattyshalom/fiberops@sha256:07000a66d751b031806b3a0b9d100291fcb287f2a29e3e03eabed9f53deb39dd"
+    },
+    {
       "version": "1.0.2",
       "publishedAt": "2026-12-07T16:49:00Z",
       "severity": "NORMAL",
